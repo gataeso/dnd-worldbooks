@@ -1,7 +1,7 @@
 {
   "id": "124964d7-0c0d-4b0f-bcf0-05dbfcbc9b3a",
   "scriptName": "DND-隐藏设定录入",
-  "findRegex": "/<设定录入>[\\s\\S]*?<\\/设定录入>/g",
+  "findRegex": "/<设定录入>[\\s\\S]*?(?:<\\/设定录入>|$)/g",
   "replaceString": "",
   "trimStrings": [],
   "placement": [
